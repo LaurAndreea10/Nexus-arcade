@@ -1,108 +1,145 @@
 # 🕹️⚡ NEXUS ARCADE
-### Three worlds. Infinite levels. One score. 🚀
 
-**NEXUS ARCADE** is a high-energy **multi-mode arcade experience** where memory, speed, precision, and reflexes collide in one evolving challenge.  
-Jump across worlds, build combos, earn XP, unlock progress, and push your skills to the limit. 🔥
+### Enter the Nexus. Train your skills. Climb the rank. 🚀
 
----
-
-## 🌌 What Is NEXUS ARCADE?
-
-**NEXUS ARCADE** is not just one game — it is a fusion of multiple arcade experiences connected by one progression system.  
-Every mode tests a different skill. Every level raises the pressure. Every round pushes you further. ⚔️
-
-It is built for players who want:
-- fast action ⚡
-- sharp focus 🎯
-- rewarding progression 🏆
-- intense replay value 🔁
+**NEXUS ARCADE** is a futuristic arcade skill game where three fast challenges are connected by one progression system.  
+You do not just play separate mini-games — you enter the **Nexus**, train different abilities, earn energy, unlock medals, and climb from **Spark** to **Nexus Mastery**.
 
 ---
 
-## 🎮 Core Worlds
+## 🌌 Core Fantasy
 
-### 🎵 Synth Memory
-**Audio + Memory**
+Inside the Nexus, every world tests a different skill:
 
-Match sound pairs while dealing with obstacles and a shrinking timer.  
-Each level becomes more intense with more cards, more traps, and more pressure. 🧠💥
+- 🧠 **Focus** through memory and pattern recognition
+- 🎯 **Precision** through accuracy and timing
+- ⚡ **Reflex** through speed, movement, and survival
 
-### 🌍 Gravity Hunt
-**Precision + Speed**
+Every run gives you a reason to retry: beat your score, build a bigger combo, earn more XP, unlock a medal, and push your Nexus Rank higher.
 
-Click targets before they disappear, avoid traps, hit bonus orbs, and survive the boss wave.  
-This mode is all about accuracy, reaction time, and staying calm under pressure. 🎯⚡
-
-### ✨ Particle Dash
-**Reflexes + Flow**
-
-Control your particle through gates, dodge walls, collect orbs, and adapt as the speed increases over time.  
-The longer you survive, the more intense the experience becomes. 🌠🔥
+> **Master the worlds. Build the combo. Become Nexus.**
 
 ---
 
-## 🚀 Key Features
+## 🎮 The Three Nexus Worlds
 
-- 🕹️ **3 unique arcade worlds**
-- ♾️ **Infinite level progression**
-- ⭐ **Unified score and XP system**
-- ⚡ **Combo-based gameplay**
-- 🏅 **Medals and achievements**
-- 📈 **Level tracking and total XP progression**
-- 💥 **Multiple skill-based game modes**
-- 🔁 **Strong replayability with increasing challenge**
+### 🎵 Synth Memory — Focus
 
----
+Match neon sound-pairs, avoid corrupted cards, and keep your mind sharp under a shrinking timer.  
+Good memory, fast decisions, and clean combos generate **Focus Energy**.
 
-## 🎯 Why It Stands Out
+### 🌍 Gravity Hunt — Precision
 
-**NEXUS ARCADE** combines different types of gameplay into one connected journey.  
-Instead of repeating the same mechanic, it constantly challenges the player in new ways:
+Hit targets before they vanish, avoid traps, collect bonus orbs, and survive high-pressure waves.  
+Accurate taps and mistake-free streaks generate **Precision Energy**.
 
-- memory 🧠  
-- speed ⚡  
-- accuracy 🎯  
-- movement control 🌌  
+### ✨ Particle Dash — Reflex
 
-This creates an arcade experience that feels dynamic, competitive, and addictive. 🔥
+Guide your particle through gates, dodge walls, collect orbs, and survive as the speed rises.  
+Fast reactions and smooth movement generate **Reflex Energy**.
 
 ---
 
-## 🕹️ How to Play
+## 📈 Nexus Progression
 
-1. Enter the arcade 🚀
-2. Choose your challenge from the available worlds 🌍
-3. Complete rounds and survive increasing difficulty 💥
-4. Build combos and collect points ⚡
-5. Earn XP, medals, and achievements 🏆
-6. Keep pushing forward through endless progression ♾️
+All three worlds feed the same progression loop:
 
----
-
-## 📊 Progression System
-
-Your performance is not just measured by score.  
-**NEXUS ARCADE** tracks your growth through:
-
-- **Level**
-- **Total XP**
-- **Best Combo**
-- **Medals**
-- **Achievements**
-
-Every run matters. Every improvement counts. 💫
+1. Choose a world or daily challenge.
+2. Play a fast arcade run.
+3. Build score and combo.
+4. Earn Focus, Precision, or Reflex.
+5. Gain Nexus XP.
+6. Unlock medals, ranks, and visual rewards.
+7. Retry instantly for a better run.
 
 ---
 
-## 🌟 Experience
+## 🏆 Nexus Ranks
 
-This project delivers the feeling of a modern arcade hub:
-- fast-paced ✅
-- visually engaging ✅
-- skill-driven ✅
-- rewarding to replay ✅
+Your performance increases your **Nexus Rank**:
 
-Whether you prefer memory games, precision challenges, or reflex-based movement, **NEXUS ARCADE** gives you a full-action playground in one package. 🎮
+| Rank | Meaning |
+| --- | --- |
+| ✨ Spark | You entered the Nexus. |
+| 🔌 Circuit | You understand the system. |
+| 💓 Pulse | You can build consistent combos. |
+| 🧬 Core | You are strong across all worlds. |
+| 🌌 Nexus | You reached mastery. |
+
+Future versions can connect each rank to unlockable themes, portal effects, result animations, and special challenges.
+
+---
+
+## ⏱️ Game Modes
+
+### Quick Run
+
+A short arcade session designed for instant mobile play. Perfect for chasing a better score in under a minute.
+
+### Daily Run
+
+One featured challenge per day with a fixed world and modifier. Built for replay value and daily motivation.
+
+### Endless Mode
+
+Survive as difficulty keeps rising. Best for high-score players who want long runs and bigger combos.
+
+### Challenge Mode
+
+Preset objectives with medal goals. Ideal for future updates and skill-based missions.
+
+---
+
+## 🏅 Medals & Local Scores
+
+Each world can reward medals based on performance:
+
+- 🥉 Bronze — completed the run
+- 🥈 Silver — strong score
+- 🥇 Gold — high score and solid combo
+- 🌌 Nexus — excellent run with mastery-level performance
+
+The game is designed to support:
+
+- best score per world
+- top local scores
+- best combo
+- medals per mode
+- daily challenge score
+- saved progress with local storage
+
+No server is required for the first release. Global leaderboards can be added later with Google Play Games Services.
+
+---
+
+## ✨ Key Features
+
+- 🕹️ Three futuristic arcade worlds
+- 🧠 Focus, 🎯 Precision, and ⚡ Reflex progression
+- 📈 Unified Nexus XP and rank system
+- 🏆 Rank ladder from Spark to Nexus
+- ⚡ Combo-based gameplay
+- 🏅 Medals and achievements
+- ⏱️ Quick Run and Daily Run direction
+- 🔁 Instant retry loop
+- 💾 Local progress and best scores
+- 🌌 Neon arcade visual identity
+- 📱 Mobile-first polish direction
+
+---
+
+## 📱 Mobile Polish Goals
+
+NEXUS ARCADE is built around short, satisfying mobile sessions. The most important polish goals are:
+
+- one-screen tutorial for every world
+- clear score and combo feedback
+- satisfying success/fail sound effects
+- haptic feedback for hits, matches, mistakes, medals, and rank-ups
+- large touch targets
+- instant retry button
+- clean results screen with XP, medal, combo, and best score
+- memorable home screen with three portals, rank, XP bar, and daily challenge
 
 ---
 
@@ -113,21 +150,47 @@ Whether you prefer memory games, precision challenges, or reflex-based movement,
 
 ---
 
-## 🛠️ Future Ideas
+## 🛠️ Roadmap
 
-- 🌈 More worlds and game modes
-- 🏆 Global leaderboard
-- 🎵 Enhanced audio feedback
-- 📱 Mobile-friendly controls
-- 👾 Boss variations
-- 🎨 Unlockable themes and visual skins
-- 💾 Save progression system
+### High priority
+
+- Nexus Rank system
+- Focus / Precision / Reflex resources
+- Daily Challenge
+- 60-second Quick Run
+- local best score per mode
+- top 5 local leaderboard
+- one-screen tutorials
+- result screen with XP, medal, combo, and retry
+- sound effects
+- haptic feedback
+- mobile control polish
+
+### Future ideas
+
+- unlockable themes
+- new portal effects
+- boss variations
+- global leaderboard
+- Google Play Games Services integration
+- more challenge modifiers
+- new worlds
+
+---
+
+## 🎯 Play Store Positioning
+
+**Short description:**  
+Enter the Nexus and master three futuristic arcade worlds of memory, precision, and reflex.
+
+**Long positioning:**  
+**NEXUS ARCADE** is a futuristic skill arcade where every run powers your Nexus Rank. Train Focus in Synth Memory, Precision in Gravity Hunt, and Reflex in Particle Dash. Chase medals, beat your local scores, complete daily challenges, and climb from Spark to Nexus mastery.
 
 ---
 
 ## ❤️ Final Note
 
-**NEXUS ARCADE** is where multiple skills meet one challenge.  
-It is fast, intense, and built to keep players coming back for “just one more run.”
+**NEXUS ARCADE** is designed to feel like more than three mini-games.  
+It is a connected arcade system where every run matters, every skill has a purpose, and every retry pushes you closer to mastery.
 
-**Master the worlds. Build the combo. Own the arcade.** 🕹️⚡✨
+**Enter the Nexus. Train the three skills. Become the master.** 🕹️⚡✨
